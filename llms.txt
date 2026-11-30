@@ -1,0 +1,19 @@
+# java-tenant-bucket-lifecycle
+
+> Spring-style Java service example for tenant buckets and coordinated credential offboarding.
+
+## What this repository proves
+
+User outcome: A compact Java lifecycle service that keeps tenant storage deletion and credential revocation in one flow.
+Use case: tenant-bucket-offboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.bucket.create`
+
+Infrai capabilities used: storage.bucket.create, storage.bucket.delete, account.keys.create, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/game/TenantPolicyTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
